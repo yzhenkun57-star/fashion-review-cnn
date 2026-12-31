@@ -1,0 +1,4 @@
+平台：GitHub
+项目地址：https://github.com/yzhenkun57-star/fashion-review-cnn
+仓库可见性：公开
+默认分支：main
