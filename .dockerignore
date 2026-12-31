@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!requirements.txt
+!src/
+!src/*.py
+!frontend/
+!frontend/*
+!models/
+!models/best_model.pth
+!dataset/
+!dataset/demo/
+!dataset/demo/*.png

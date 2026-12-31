@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衣物识别与复核</title>
+<link rel="stylesheet" href="/static/style.css"><script defer src="/static/script.js"></script>
+</head><body>
+<header><div class="line"><div class="brand">
+<svg viewBox="0 0 44 44" width="42" height="42" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#126656"/><path d="M18 14a4 4 0 1 1 5 4v2L36 28q2 3-2 3H10q-4 0-2-3l12-7" stroke="white" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="2.5"/></svg>
+衣物识别与复核</div><span id="status" role="status">正在检查模型…</span></div></header>
+<main>
+<div id="intro"><div><small>FASHION-MNIST</small><h1>这件衣物属于哪一类？</h1></div>
+<p>选择一张主体居中、深色背景的单品图。<br>图片只在本机内存中处理，不会保存。</p></div>
+<div class="panels">
+<section><h2>输入图片 <span id="fileMeta">JPG / PNG / WebP　≤ 5 MB</span></h2>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+<button id="preview" aria-label="选择图片或拖入文件"><img alt="待识别衣物" hidden><span id="drop">＋<br>点击选图或拖放图片</span></button>
+<div class="actions"><button id="pick">选择图片</button><button id="submit" disabled>开始识别　→</button></div>
+</section>
+<section aria-live="polite" id="right"><h2>识别结果 <span id="speed">等待输入</span></h2>
+<div id="empty">选图后点击「开始识别」<br>查看模型的前三个候选类别和复核建议。</div>
+<div id="output" hidden><div class="line" id="headline"><strong id="label"></strong><b id="conf"></b></div>
+<div id="bars"></div><div id="advice"><strong></strong><p></p></div></div>
+</section></div>
+<div class="line samples"><div><h2>试用留出样本</h2><p>选一张，再点击「开始识别」。</p></div><div id="examples"></div></div>
+<footer><span id="model">PyTorch</span><span>仅支持十类单品。高置信度也可能出错。</span></footer>
+</main></body></html>
